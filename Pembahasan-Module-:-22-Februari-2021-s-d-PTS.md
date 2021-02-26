@@ -16,3 +16,10 @@
 * Membuat UI Design Login, Register dan Dashboard untuk Akses Pendidik
 
 <img src="https://github.com/eljitech/attendance/blob/master/picture/capture/Screenshot%20from%202021-02-26%2007-22-21.png"/>
+
+### 26 Februari 2021 : Integrasi UI Welcome Activity kedalam Project Android
+* Integrasi UI Welcome Activity
+
+<img src="https://github.com/eljitech/attendance/blob/master/picture/capture/Screenshot%20from%202021-02-26%2014-16-40.png"/>
+
+Kirimkan tugas ke email septiadi.imail@gmail.com
