@@ -9,11 +9,13 @@
 
 ### 24 Februari 2021 : Flowmap aplikasi presensi di muat dari API yang sudah selesai (Menampilkan List Kelas)
 * Membuat Flowchart dari Aplikasi Client android untuk Absensi Siswa
+* Akses Link whimsical.com <a href="https://whimsical.com/scetch-designing-5Nvfp211DB62e1fkP8Rsuo">disini</a> lalu password pakai ini <b>XRPL-DESIGN</b>
 
 <img src="https://github.com/eljitech/attendance/blob/master/picture/capture/Screenshot%20from%202021-02-26%2007-25-04.png"/>
 
 ### 25 Februari 2021 : Membuat UI Design Welcome, Login, Register & Dashboard
 * Membuat UI Design Login, Register dan Dashboard untuk Akses Pendidik
+* Akses Link figma.com <a href="https://www.figma.com/file/G9TLnfTncGmEM89TVVCmb2/UI-Attendance?node-id=0%3A1">disini</a> 
 
 <img src="https://github.com/eljitech/attendance/blob/master/picture/capture/Screenshot%20from%202021-02-26%2007-22-21.png"/>
 
