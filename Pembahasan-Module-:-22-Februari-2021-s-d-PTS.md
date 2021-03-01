@@ -22,4 +22,10 @@
 
 <img src="https://github.com/eljitech/attendance/blob/master/picture/capture/Screenshot%20from%202021-02-26%2014-16-40.png"/>
 
-Kirimkan tugas ke email septiadi.imail@gmail.com
+### 01 Maret 2021 : Integrasi UI Login Activity kedalam Project Android
+* Integrasi UI Welcome Activity
+* Implementasi Intent
+
+<img src="https://github.com/eljitech/attendance/blob/master/picture/capture/Peek%202021-03-01%2011-25.gif"/>
+
+### Kirimkan tugas ke email septiadi.imail@gmail.com
