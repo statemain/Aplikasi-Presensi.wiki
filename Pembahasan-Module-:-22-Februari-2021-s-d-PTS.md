@@ -30,4 +30,10 @@
 
 <img src="https://github.com/eljitech/attendance/blob/master/picture/capture/Peek%202021-03-01%2011-25.gif"/>
 
+### 03 Maret 2021 : Slicing UI Register ke Android Layout & Implementasi API Register
+* Slicing UI Register ke Android Layout
+* Implementasi API Register
+
+<img src="https://github.com/eljitech/attendance/blob/master/picture/capture/Peek%202021-03-03%2012-19.gif"/>
+
 ### Kirimkan tugas ke email septiadi.imail@gmail.com
